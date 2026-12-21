@@ -183,6 +183,14 @@ h1, h2, h3, .font-display {
   .curvas-lateral { display: none; }
 }
 
+/* Velo de la vista ampliada de certificados: noche marina con una bruma de
+   petróleo. Igual en ambos temas, como la navegación. */
+.velo-agua {
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 45%, rgba(37, 109, 134, 0.45) 0%, transparent 70%),
+    rgba(11, 24, 48, 0.93);
+}
+
 /* Accesibilidad: respeta preferencia de movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
   html {

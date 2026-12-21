@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Logo from "@/components/Logo";
 import ThemeToggle from "@/components/ThemeToggle";
+import VerCertificado from "@/components/VerCertificado";
 
 export const metadata: Metadata = {
   title: "Formación · Isaac Calderón Derat",
@@ -84,6 +85,22 @@ const NEWMAN = [
   },
 ];
 
+/* Sin registro público del emisor: «Verificar» muestra el certificado mismo.
+   Las firmas van difuminadas en el archivo, no por CSS. */
+const FELICIDAD = [
+  {
+    titulo: "Certificate in Happiness Studies — Certified Happiness Trainer",
+    detalle:
+      "15 de diciembre de 2026 · acredita Introduction to Happiness Studies y Facilitating Happiness, cohorte de febrero de 2024 · con sello CCE (Continuing Coach Education) de la International Coach Federation",
+    certificado: {
+      src: "/formacion/certificate-happiness-studies.webp",
+      alt: "Certificado de la Happiness Studies Academy a nombre de Isaac Calderon Derat: Certificate in Happiness Studies, Certified Happiness Trainer, 15 de diciembre de 2026, con los sellos del IBI y de Continuing Coach Education. Las firmas aparecen difuminadas.",
+      width: 1600,
+      height: 1132,
+    },
+  },
+];
+
 const NEUROFEEDBACK = [
   {
     titulo: "Uso clínico del neurofeedback y desarrollo de protocolos, teoría y práctica",
@@ -128,7 +145,7 @@ export default function FormacionPage() {
           <h1 className="font-display text-4xl md:text-5xl leading-tight">Formación</h1>
           <p className="text-base leading-relaxed opacity-60 max-w-xl">
             Las certificaciones de abajo son verificables: cada insignia enlaza al
-            registro del emisor.
+            registro del emisor o muestra el certificado.
           </p>
         </div>
       </header>
@@ -193,6 +210,25 @@ export default function FormacionPage() {
                 <li key={n.titulo} className="py-4 flex flex-wrap items-baseline gap-x-4 gap-y-1">
                   <span className="text-sm">{n.titulo}</span>
                   <span className="text-xs text-foreground/45">{n.detalle}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          {/* ── Psicología positiva ──────────────────────────── */}
+          <section>
+            <div className="mb-6 border-l-2 border-brand-teal/40 pl-4">
+              <h2 className="font-display text-xl leading-snug">Psicología positiva</h2>
+              <p className="text-xs text-foreground/60 mt-1">
+                Happiness Studies Academy (Tal Ben-Shahar) · Instituto de Bienestar Integral (IBI)
+              </p>
+            </div>
+            <ul className="divide-y divide-foreground/10 border-t border-foreground/10">
+              {FELICIDAD.map((f) => (
+                <li key={f.titulo} className="py-4 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                  <span className="text-sm">{f.titulo}</span>
+                  <span className="text-xs text-foreground/45">{f.detalle}</span>
+                  <VerCertificado {...f.certificado} titulo={f.titulo} />
                 </li>
               ))}
             </ul>
