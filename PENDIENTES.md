@@ -46,7 +46,7 @@ superlativos vacíos. Prefiere «proceso terapéutico», «sistema nervioso»,
 «acompañamiento», «integración», «estados ampliados de conciencia». Y una regla
 que se aplicó todo el día: **pruebas concretas antes que autoelogio abstracto.**
 
-**Paleta «Flores sobre agua»**, en `app/globals.css` y `tailwind.config.ts`:
+**Paleta del sistema visual v0.2** (antes «Flores sobre agua»; el nombre no es un motivo visual), en `app/globals.css` y `tailwind.config.ts`:
 
 ```
 #0B1830 noche   #183463 marino   #256D86 petróleo

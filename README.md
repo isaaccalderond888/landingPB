@@ -16,4 +16,4 @@ claude
 Luego: `Lee briefs/2026-09-18-entrevista-20min.md y genera el carrusel en out/2026-09-18/`
 
 ## Design system
-Flores sobre agua — ver `CLAUDE.md` y `isaaccalderond888/landingPB`.
+Sistema visual de Isaac Calderón, v0.2 (antes «Flores sobre agua»; el nombre no es un motivo visual) — ver `CLAUDE.md` y `isaaccalderond888/landingPB`.

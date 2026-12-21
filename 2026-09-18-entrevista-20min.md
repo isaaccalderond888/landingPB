@@ -39,7 +39,7 @@ o WhatsApp: https://wa.me/5214424752806
    wa.me/5214424752806
 
 ## Dirección de arte
-- Modo oscuro editorial (Flores sobre agua)
+- Modo oscuro editorial (sistema visual de Isaac)
 - Fondo `#0B1830` · superficies `#183463` / `#142B52`
 - Texto `#EEF2EC` · acento `#EAD06A` · secundario `#256D86` / `#BCD3D6`
 - Plus Jakarta Sans · poco texto · mucho aire

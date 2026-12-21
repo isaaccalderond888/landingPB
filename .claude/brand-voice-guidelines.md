@@ -18,7 +18,7 @@ Esta guía sustituye la versión de abril de 2026 basada en “Sea from Space”
 
 ## Intención
 
-Una presencia serena, acuática y editorial: profundidad sin oscuridad impostada, calidez sin autoayuda genérica y precisión sin rigidez.
+Una presencia serena y editorial: profundidad sin oscuridad impostada, calidez sin autoayuda genérica y precisión sin rigidez.
 
 ## Fundaciones visuales confirmadas
 
