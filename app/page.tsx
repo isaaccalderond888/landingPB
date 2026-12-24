@@ -2,7 +2,8 @@ import Image from "next/image";
 import ThemeToggle from "@/components/ThemeToggle";
 import CalendlyAccordion from "@/components/CalendlyAccordion";
 import AgendarPresencial from "@/components/AgendarPresencial";
-import Logo from "@/components/Logo";
+import Hilo from "@/components/Hilo";
+import Marca from "@/components/Marca";
 
 const WA = "https://wa.me/524424752806?text=Hola%20Isaac%2C%20me%20interesa%20saber%20m%C3%A1s%20sobre%20tu%20trabajo";
 
@@ -43,6 +44,27 @@ const structuredData = {
   ]
 };
 
+const ENFOQUE = [
+  {
+    titulo: "Trauma",
+    enfoques: "Psicotraumatología, trabajo con partes y reprocesamiento",
+    texto: "Lo que hoy te estorba quizá un día te protegió: estar alerta, desconectarte, complacer, controlar. Escuchamos esas partes de ti sin pelear con ellas. No necesitas contarlo todo ni revivirlo. Vamos en dosis que puedas sostener, y siempre podemos parar.",
+    hilo: { viewBox: "5 305 695 235", desde: 0, hasta: 0.36 },
+  },
+  {
+    titulo: "Cuerpo",
+    enfoques: "Dimensión somática, Danza\u00a0Primal y neurofeedback",
+    texto: "El peligro pasó, pero tu cuerpo puede seguir respondiendo igual. Aprendemos a reconocerlo y a regularlo; cuando hace falta, con neurofeedback. Y con Danza Primal, el movimiento, la respiración y el sonido se vuelven un puente: del cuerpo hacia la conciencia.",
+    hilo: { viewBox: "700 305 640 235", desde: 0.33, hasta: 0.62 },
+  },
+  {
+    titulo: "Conciencia",
+    enfoques: "Psicología transpersonal y terapia asistida con psicodélicos",
+    texto: "Eres más que tu historia y tus síntomas. Con meditación y, en algunos casos, estados ampliados de conciencia, exploramos lo que te da sentido y lo que va más allá de ti. Acompaño la preparación y la integración, en un contexto clínico y ético.",
+    hilo: { viewBox: "1340 45 860 480", desde: 0.58, hasta: 1 },
+  },
+];
+
 export default function Home() {
   return (
     <div className="bg-background text-foreground min-h-screen">
@@ -50,13 +72,8 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\u003c") }} />
 
       {/* NAV */}
-      <nav aria-label="Navegación principal" className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between gap-2 px-4 sm:px-6 md:px-12 py-3 md:py-5 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10 shadow-[0_4px_24px_rgba(11,24,48,0.18)]">
-        <div className="flex items-center gap-3">
-          <Logo size={32} variant="color" />
-          <span className="text-xs sm:text-sm tracking-wide sm:tracking-widest uppercase text-white/80 max-w-[125px] sm:max-w-none">
-            Isaac Calderón Derat
-          </span>
-        </div>
+      <nav aria-label="Navegación principal" className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between gap-2 px-4 sm:px-6 md:px-12 py-2.5 md:py-3 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10 shadow-[0_4px_24px_rgba(11,24,48,0.18)]">
+        <Marca />
         <div className="flex items-center gap-2 md:gap-8">
           <a href="#enfoque" className="rounded-sm text-xs tracking-widest uppercase text-white/60 hover:text-[#69A5BB] transition-colors hidden md:block">Enfoque</a>
           <a href="#proceso" className="rounded-sm text-xs tracking-widest uppercase text-white/60 hover:text-[#69A5BB] transition-colors hidden md:block">Proceso</a>
@@ -80,14 +97,18 @@ export default function Home() {
               <p className="text-xs tracking-widest uppercase text-brand-gold opacity-90">
                 Psicólogo · Psicoterapeuta Transpersonal
               </p>
-              <h1 className="font-display text-4xl md:text-5xl lg:text-6xl xl:text-7xl leading-tight text-white text-balance">
-                Psicoterapia informada en trauma.
+              <h1 className="font-display text-[clamp(3rem,14.5vw,4rem)] md:text-6xl lg:text-7xl leading-none tracking-[-0.02em] text-[#EEF2EC]">
+                Psicoterapia
               </h1>
-              <p className="font-display text-2xl md:text-3xl lg:text-4xl xl:text-5xl leading-tight text-brand-mint/60">
-                Trabajo con el cuerpo, el sistema nervioso y lo que no
-                pudo ser procesado.
+              <p className="text-[clamp(1.2rem,6vw,1.6rem)] md:text-2xl lg:text-3xl font-medium leading-tight whitespace-nowrap text-brand-mint">
+                trauma · cuerpo · conciencia
               </p>
             </div>
+
+            <p className="text-xl md:text-2xl leading-snug text-[#EEF2EC] max-w-md text-balance">
+              Trabajo con el cuerpo, el sistema nervioso y lo que no
+              pudo ser procesado.
+            </p>
 
             <p className="text-base md:text-lg leading-relaxed text-white/70 max-w-md">
               Acompañamiento terapéutico presencial en Ciudad de México y
@@ -130,53 +151,33 @@ export default function Home() {
       </section>
 
       {/* SECCIÓN 2 — ENFOQUE */}
-      <section id="enfoque" className="scroll-mt-20 px-6 md:px-12 lg:px-20 py-14 bg-background">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-xs tracking-widest uppercase text-brand-teal opacity-70 mb-8">
+      <section id="enfoque" className="fondo-enfoque relative overflow-hidden scroll-mt-16 px-6 md:px-12 lg:px-20 pt-16 pb-16 md:pt-20 md:pb-20">
+        <div aria-hidden="true" className="curvas-enfoque pointer-events-none absolute inset-x-0 bottom-0 h-3/4" />
+        <div className="relative z-10 max-w-6xl mx-auto">
+          <h2 className="font-display text-4xl md:text-5xl leading-tight tracking-[-0.02em]">
             Cómo trabajo
           </h2>
-          <div className="grid md:grid-cols-3 gap-5">
 
-            <div className="group bg-surface border border-border-theme p-6 rounded-sm hover:-translate-y-2 hover:shadow-[0_12px_40px_rgba(37,109,134,0.18)] hover:border-brand-teal/40 transition-all duration-300 cursor-default">
-              <div className="w-10 h-0.5 bg-brand-gold mb-5 group-hover:w-16 transition-all duration-300" />
-              <h3 className="font-display text-xl leading-snug mb-3">
-                Psicotraumatología y enfoque somático
-              </h3>
-              <p className="text-sm leading-relaxed text-foreground/70">
-                El trauma vive en el cuerpo — en los patrones de activación
-                del sistema nervioso, en lo que no pudo ser procesado.
-                Por eso el cuerpo es parte central del proceso, no un
-                añadido al final.
-              </p>
-            </div>
+          {/* Escritorio: un solo hilo sobre las tres columnas. */}
+          <Hilo viewBox="0 45 2200 495" className="hidden md:block w-full h-auto -mt-14 lg:-mt-20 text-interactive-text dark:text-brand-gold" />
 
-            <div className="group bg-surface border border-border-theme p-6 rounded-sm hover:-translate-y-2 hover:shadow-[0_12px_40px_rgba(37,109,134,0.18)] hover:border-brand-teal/40 transition-all duration-300 cursor-default">
-              <div className="w-10 h-0.5 bg-brand-teal mb-5 group-hover:w-16 transition-all duration-300" />
-              <h3 className="font-display text-xl leading-snug mb-3">
-                Neurofeedback informado en trauma
-              </h3>
-              <p className="text-sm leading-relaxed text-foreground/70">
-                Cuando el proceso lo requiere, integro evaluación y
-                entrenamiento de ondas cerebrales. No como tecnología
-                separada — como una capa más de comprensión del
-                sistema nervioso.
-              </p>
-            </div>
-
-            <div className="group bg-surface border border-border-theme p-6 rounded-sm hover:-translate-y-2 hover:shadow-[0_12px_40px_rgba(37,109,134,0.18)] hover:border-brand-teal/40 transition-all duration-300 cursor-default">
-              <div className="w-10 h-0.5 bg-brand-mint mb-5 group-hover:w-16 transition-all duration-300" />
-              <h3 className="font-display text-xl leading-snug mb-3">
-                Terapia asistida con psicodélicos
-              </h3>
-              <p className="text-sm leading-relaxed text-foreground/70">
-                Acompaño preparación e integración con medicina
-                psicodélica y enteógenos en contexto clínico y ético. El
-                trabajo está antes y después de la experiencia: eso es lo
-                que la vuelve parte de un proceso.
-              </p>
-            </div>
-
+          <div className="mt-2 md:mt-10 grid md:grid-cols-3 gap-14 md:gap-8 lg:gap-12">
+            {ENFOQUE.map((e) => (
+              <div key={e.titulo}>
+                {/* Teléfono: el mismo hilo sale por un borde y sigue en la siguiente. */}
+                <Hilo {...e.hilo} duracion={2.6} className="md:hidden block w-screen max-w-none -mx-6 h-auto mb-6 text-interactive-text dark:text-brand-gold" />
+                <h3 className="font-display text-4xl lg:text-5xl leading-tight tracking-[-0.02em]">{e.titulo}</h3>
+                <p className="mt-3 font-semibold leading-snug text-interactive-text dark:text-brand-gold md:min-h-[4.2em] lg:min-h-[2.8em] text-balance">
+                  {e.enfoques}
+                </p>
+                <p className="mt-4 leading-[1.7] text-foreground/90">{e.texto}</p>
+              </div>
+            ))}
           </div>
+
+          <p className="mt-14 md:mt-16 text-center font-nombre text-2xl lg:text-[28px] leading-snug text-balance text-interactive-text dark:text-brand-mint">
+            No hay un orden fijo. A veces avanzamos, a veces volvemos al mismo nudo desde otro lugar.
+          </p>
         </div>
       </section>
 

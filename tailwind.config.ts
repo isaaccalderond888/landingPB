@@ -12,6 +12,7 @@ const config: Config = {
     extend: {
       fontFamily: {
         display: ["var(--font-jakarta)", "system-ui", "sans-serif"],
+        nombre: ["var(--font-cardo)", "Georgia", "serif"],
         sans: ["var(--font-jakarta)", "Inter", "system-ui", "sans-serif"],
       },
       colors: {

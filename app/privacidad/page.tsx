@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Logo from "@/components/Logo";
+import Marca from "@/components/Marca";
 import ThemeToggle from "@/components/ThemeToggle";
 
 export const metadata: Metadata = {
@@ -39,13 +39,10 @@ export default function PrivacidadPage() {
     <div className="bg-background text-foreground min-h-screen">
       <nav
         aria-label="Navegación"
-        className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-5 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10"
+        className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-3 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10"
       >
         <Link href="/" className="flex items-center gap-3 group">
-          <Logo size={32} variant="color" />
-          <span className="text-sm tracking-widest uppercase text-white/65 group-hover:text-white transition-colors hidden sm:block">
-            Isaac Calderón Derat
-          </span>
+          <Marca />
         </Link>
         <ThemeToggle />
       </nav>

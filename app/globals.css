@@ -183,6 +183,29 @@ h1, h2, h3, .font-display {
   .curvas-lateral { display: none; }
 }
 
+/* «Cómo trabajo»: crema en claro; en oscuro, marino con luz al centro. */
+.fondo-enfoque { background: var(--background); }
+.dark .fondo-enfoque {
+  background: radial-gradient(ellipse 75% 80% at 45% 42%, #1c3161 0%, #14254a 55%, #0b1830 100%);
+}
+.curvas-enfoque {
+  background-color: var(--interactive-text);
+  -webkit-mask-image: url("/arte/curvas-hero.svg"), linear-gradient(to top, #000 0%, transparent 95%);
+  mask-image: url("/arte/curvas-hero.svg"), linear-gradient(to top, #000 0%, transparent 95%);
+  -webkit-mask-size: cover, 100% 100%;
+  mask-size: cover, 100% 100%;
+  -webkit-mask-position: bottom center, bottom center;
+  mask-position: bottom center, bottom center;
+  -webkit-mask-repeat: no-repeat, no-repeat;
+  mask-repeat: no-repeat, no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+  opacity: 0.12;
+}
+@media (max-width: 767px) {
+  .curvas-enfoque { display: none; }
+}
+
 /* Velo de la vista ampliada de certificados: noche marina con una bruma de
    petróleo. Igual en ambos temas, como la navegación. */
 .velo-agua {

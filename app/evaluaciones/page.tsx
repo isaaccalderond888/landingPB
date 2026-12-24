@@ -3,7 +3,7 @@
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import Logo from "@/components/Logo";
+import Marca from "@/components/Marca";
 import ThemeToggle from "@/components/ThemeToggle";
 import PHQ9 from "@/components/tests/PHQ9";
 import GAD7 from "@/components/tests/GAD7";
@@ -72,13 +72,10 @@ function EvaluacionesPageInner() {
       {/* NAV */}
       <nav
         aria-label="Navegación"
-        className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-5 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10 shadow-[0_4px_24px_rgba(11,24,48,0.18)]"
+        className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-3 bg-brand-night/90 text-[#EEF2EC] backdrop-blur-md border-b border-white/10 shadow-[0_4px_24px_rgba(11,24,48,0.18)]"
       >
         <Link href="/" className="flex items-center gap-3 group">
-          <Logo size={32} variant="color" />
-          <span className="text-sm tracking-widest uppercase text-white/65 group-hover:text-white transition-colors hidden sm:block">
-            Isaac Calderón Derat
-          </span>
+          <Marca />
         </Link>
         <div className="flex items-center gap-6 md:gap-8">
           <Link href="/#agendar" className="rounded-sm text-xs tracking-widest uppercase text-white/60 hover:text-[#69A5BB] transition-colors hidden md:block">

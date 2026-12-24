@@ -1,14 +1,22 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Cardo, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
 
-// Tipografía única (display + body) — Sistema de Diseño - Marca Personal ICD
+// Tipografía de todo el sitio (display + body) — Sistema de Diseño - Marca Personal ICD
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-jakarta",
+  display: "swap",
+});
+
+// Solo para el nombre de Isaac y la frase de cierre de «Cómo trabajo».
+const cardo = Cardo({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-cardo",
   display: "swap",
 });
 
@@ -25,8 +33,7 @@ export const metadata: Metadata = {
     siteName: "Isaac Calderón Derat",
     locale: "es_MX",
     type: "website",
-    // Imagen generada dinámicamente por app/opengraph-image.tsx
-    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
+    // La imagen sale de app/opengraph-image.png
   },
 };
 
@@ -41,7 +48,7 @@ export default function RootLayout({
         <meta name="theme-color" content="#0B1830" />
         <script dangerouslySetInnerHTML={{ __html: "try{document.documentElement.classList.toggle('dark',localStorage.getItem('theme')!=='light')}catch(e){}" }} />
       </head>
-      <body className={`${jakarta.variable} antialiased`}>
+      <body className={`${jakarta.variable} ${cardo.variable} antialiased`}>
         {children}
 
       </body>

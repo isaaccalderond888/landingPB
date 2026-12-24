@@ -54,7 +54,8 @@ que se aplicó todo el día: **pruebas concretas antes que autoelogio abstracto.
 ```
 
 El sol nunca va como texto sobre fondo claro; ahí se usa `#8A6B22`.
-Tipografía única: Plus Jakarta Sans.
+Tipografía: Plus Jakarta Sans. Cardo solo para el nombre en la barra y la frase
+de cierre de «Cómo trabajo» (logo v8, aprobado por Isaac el 24 dic 2026).
 
 **Verificar sobre lo compilado, no sobre el código.** Dos trampas que costaron
 tiempo real esta sesión:
